@@ -73,8 +73,8 @@
 
   <!-- quote text lines (each fades in) -->
   <g class="r1">
-  <text class="qt" x="48" y="82" fill="#e6edf3" font-size="16">It's much better to do good in a way that no one knows anything</text>
-  <text class="qt" x="48" y="110" fill="#e6edf3" font-size="16">about it.</text>
+  <text class="qt" x="48" y="82" fill="#e6edf3" font-size="16">Nothing is really work unless you would rather be doing something</text>
+  <text class="qt" x="48" y="110" fill="#e6edf3" font-size="16">else.</text>
   </g>
 
   <!-- divider line + attribution -->
@@ -83,7 +83,7 @@
           stroke="url(#aline)" stroke-width="1.5"/>
     <text class="sans" x="148" y="166"
           fill="#70A4FF" font-size="14" font-weight="600">
-      &#x2014;&#x2002;Leo Tolstoy
+      &#x2014;&#x2002;James Matthew Barrie
     </text>
   </g>
 
